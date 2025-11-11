@@ -1,0 +1,11 @@
+name: ml-env
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - scikit-learn
+  - joblib
+  - pip
+  - pip:
+      - azureml-core
+      - azureml-mlflow
